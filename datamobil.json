@@ -1,5 +1,22 @@
 [
   {
+    "id": "etap-30-kasim-2026-guncellemeleri",
+    "category": "etap",
+    "title": "30 Kasım 2026 **ETAP Güncellemeleri ve Yenilikler**",
+    "windows_karsiligi": "Windows Update / Sürüm Yenilikleri",
+    "icon": "fa-sync-alt",
+    "steps": [
+      "**30 Kasım 2026 ETAP Güncellemesi:** Etkileşimli tahtalarda performans, güvenlik, arayüz ve eğitim araçlarını iyileştiren kapsamlı güncelleme yayınlandı. Öne çıkan yenilikler aşağıdadır:",
+      "**Akıllı Kalem Modu (Pardus Kalem):** Pardus Kalem uygulamasına **Akıllı Kalem Modu** eklendi. Bu yeni mod, elle çizilen **üçgen, kare ve daire** gibi geometrik şekilleri otomatik olarak düzgün hâle getirir.",
+      "**Pardus Mağaza Yenilendi:** Pardus Mağaza'nın arayüzü iyileştirilerek sol menülü (Keşfet, Tüm Uygulamalar, Pardus Uygulamaları, Kategoriler, Güncellemeler) daha modern ve kullanıcı dostu bir yapıya kavuşturuldu.",
+      "**YouTube Sorunu Giderildi (LiderAhenk):** LiderAhenk'in video gönderme özelliğinde YouTube videolarının oynatılmasıyla ilgili yaşanan sorunlar çözüldü.",
+      "**USB Şifreleme Desteği (BTRFS):** USB bellekler artık **BTRFS** dosya sistemiyle de şifreli olarak biçimlendirilebiliyor.",
+      "**Performans ve Güvenlik Güncellemeleri:**<br>• **Paket Deposu:** 3000+ paket güncellendi (2000+ güvenlik güncellemesi).<br>• **Varsayılan Kurulu Sistem:** 350+ paket güncellendi (250+ güvenlik güncellemesi).<br>• **Linux Çekirdeği:** Çekirdek **6.12.118** sürümüne yükseltildi.<br>• **Hız İyileştirmesi:** Menü ve uygulamaların açılış performansları iyileştirildi.",
+      "**EBA ve İnternet İyileştirmeleri:**<br>• **EBA Uyumluluğu:** USB ile giriş ve kayıt işlemleri, yenilenen EBA sistemiyle uyumlu hâle getirildi.<br>• **İnternet Filtrelemesi:** DNS mekanizması dinamik hâle getirilerek kısıtlı erişim profilleri iyileştirildi.",
+      "**Desteğe Kolay Erişim (ETA Yardım → PYS):** Artık **ETA Yardım** uygulaması üzerinden doğrudan FATİH PYS portalına ulaşılabiliyor:<br><a href='https://fatihpys.eba.gov.tr' target='_blank' rel='noopener noreferrer' class='confirm-btn' style='display:inline-block; text-align:center; text-decoration:none; padding:8px 16px; margin-top:8px; border-radius:8px;'><i class='fas fa-headset'></i> FATİH PYS Destek Portalı ↗</a>"
+    ]
+  },
+  {
     "id": "pardus-meb-25-surumleri",
     "category": "goc",
     "title": "Pardus MEB 25 **Yeni Sürümleri Yayında! (LAB & İdari)**",

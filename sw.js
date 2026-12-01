@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pardus-asistan-v9.7';
+const CACHE_NAME = 'pardus-asistan-v9.8';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
