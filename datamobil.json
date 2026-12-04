@@ -1,5 +1,20 @@
 [
   {
+    "id": "etap-grub-acilis-sorunu-cozum",
+    "category": "etap",
+    "title": "Tahta Siyah **GRUB Ekranında Kalıyor** (Açılış Sorunu)",
+    "windows_karsiligi": "Açılış Hatası / Siyah Ekran (Bootmgr)",
+    "icon": "fa-terminal",
+    "steps": [
+      "**Panik Yapmayın – Hangi Tahtalar Etkileniyor?:**<br>• Akıllı tahta açılırken siyah ekranda **grub>** yazısı çıkıp kalıyorsa tahtanız bozulmadı ve format atmanıza gerek yok.<br>• Bu durum, özellikle **Vestel Faz 2 (14MB57 anakart)** modellerinden **BIOS pili zayıf** olan cihazlarda güncelleme sonrası görülebilmektedir <em>(otomatik güncelleme alan tahtaların çoğu etkilenmemiştir)</em>.<br>• **Güncellemelere Devam Edebilirsiniz:** Soruna neden olan paket bu cihazlarla uyumlu şekilde **düzeltilmiştir**. Diğer tüm tahtalarınızda rutin güncelleme işlemlerine güvenle devam edebilirsiniz.<br>• Siyah ekranda kalan tahtayı düzeltmek için USB girişine **normal bir bilgisayar klavyesi** takıp aşağıdaki adımları uygulayın.",
+      "**1. Adım – Tahtayı Masaüstüne Kadar Açın (Yöntem A – En Kolay):**<br>• Siyah ekranda **grub>** yazısının yanına klavyeden **exit** yazıp **Enter** tuşuna basın.<br>• <em>(Önemli Klavye İpucu: Bu ekranda Türkçe klavye etkin değildir. **\"i\"** harfini yazmak için klavyedeki **\"ı\"** (noktasız ı) tuşuna basın — yani **e-x-ı-t** tuşlarına bastığınızda ekranda **exit** yazacaktır.)</em><br>• Ekran tekrar gelirse aynı işlemi (**exit** + **Enter**) bir kez daha tekrarlayın. Tahta normal şekilde açılacaktır.",
+      "**1. Adım Alternatifi – Önyükleme Menüsünden Açma (Yöntem B):**<br>• Yöntem A ile açılmazsa tahtayı kapatıp yeniden açın.<br>• Açılış sırasında klavyeden art arda **F7** tuşuna basın.<br>• Çıkan listeden ok tuşlarıyla **Pardus** seçeneğinin üzerine gelip **Enter** tuşuna basın.",
+      "**2. Adım – Sorunu Kalıcı Olarak Çözün (Düzeltilmiş Güncellemeyi Yükleyin):**<br>• Tahta açıldıktan sonra yetkili (öğretmen/admin) oturumuyla giriş yapın ve **internete bağlı** olduğundan emin olun.<br>• Uygulamalar menüsünden **Pardus Güncelleyici** uygulamasını açın.<br>• **Güncellemeleri kontrol et** seçeneğine tıklayın; listede düzeltilmiş **grub** paketleri görünecektir.<br>• Alttaki **Güncelle** butonuna basıp kurulumun bitmesini bekleyin.<br>• İşlem bitince tahtayı **yeniden başlatın** ve artık siyah ekran çıkmadan açıldığını kontrol edin.",
+      "**3. Adım (Alternatif) – Güncelleyici ile Olmazsa Tek Komutla Düzeltme:**<br>• Pardus Güncelleyici üzerinden güncelleme yapılamıyorsa Uygulamalar menüsünden **Uçbirim (Terminal)** uygulamasını açın ve şu komutu yazıp **Enter** tuşuna basın:<br><code class='terminal-kodu'>sudo grub-install --removable</code>• Yetkili kullanıcı şifresi istendiğinde şifreyi yazıp **Enter**'a basın <em>(Şifre yazarken ekranda karakter görünmemesi normaldir)</em>.<br>• Ekranda **\"Kurulum tamamlandı. Hata bildirilmedi.\"** yazısı göründüğünde işlem tamamdır. Tahtayı yeniden başlatıp kontrol edin.",
+      "**Önemli Not (BIOS Pili):** BIOS pili zayıf veya bitik olduğunda tahtanın BIOS ayarları kaybolabilir. Yukarıdaki işlem tahtanın normal açılmasını sağlar ancak bitik pil kaynaklı donanım sorununu gidermez. Sorun tekrarlıyorsa BIOS pilinin yetkili teknik personel tarafından değiştirilmesini sağlayın veya <a href='https://fatihpys.eba.gov.tr' target='_blank' rel='noopener noreferrer'>FATİH PYS</a> üzerinden arıza kaydı açın."
+    ]
+  },
+  {
     "id": "etap-30-kasim-2026-guncellemeleri",
     "category": "etap",
     "title": "30 Kasım 2026 **ETAP Güncellemeleri ve Yenilikler**",
@@ -311,7 +326,7 @@
     "windows_karsiligi": "Rufus / Format",
     "icon": "fa-hdd",
     "steps": [
-      "**1. İndir:** <a href='https://meb.ai/UX7MChD' target='_blank'>meb.ai/UX7MChD</a> bu adreste bulunan **Pardus ETAP 23.4 ISO** dosyasını indirin.",
+      "**1. İndir:** <a href='https://meb.ai/UEz0iVD' target='_blank'>meb.ai/UEz0iVD</a> bu adreste bulunan **Pardus ETAP 23.4 ISO** dosyasını indirin.",
       "a. USB'yi Windows işletim sistemine sahip bilgisayardan yapyorsanız **Rufus** programını https://rufus.ie/tr/ adresinden indirin. Ardından, Rufus programını açın, ISO'yu seçin. Başlat'a basınca çıkan uyarıda mutlaka **DD Yansısı (DD Image)** modunu seçin.",
       "b. USB'yi Pardus kurulu bir bilgisayardan yapıyorsanız. Pardus Disk Yazıcı:**Pardus Disk Kalıbı Yazıcı** programı ile ISO'yu belleğe yazdırabilirsiniz."
     ]

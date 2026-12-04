@@ -1,6 +1,7 @@
 // mesaj.js - Dinamik Duyuru ve İpucu Yönetimi
 
 const announcements = [
+    `<strong>Çözüm Rehberi:</strong> <a href="rehber/etap-grub-acilis-sorunu-cozum/" onclick="return handleGuideLink(event, 'etap-grub-acilis-sorunu-cozum')" style="color: inherit; text-decoration: underline; cursor: pointer; font-weight: 600;">Tahta Siyah GRUB Ekranında mı Kalıyor? Adım Adım Kolay Çözüm <i class="fas fa-arrow-right" style="font-size:0.8rem;"></i></a>`,
     `<strong>Güncelleme:</strong> <a href="rehber/etap-30-kasim-2026-guncellemeleri/" onclick="return handleGuideLink(event, 'etap-30-kasim-2026-guncellemeleri')" style="color: inherit; text-decoration: underline; cursor: pointer; font-weight: 600;">30 Kasım 2026 ETAP Güncellemeleri Yayınlandı! (Akıllı Kalem, Yeni Mağaza) <i class="fas fa-arrow-right" style="font-size:0.8rem;"></i></a>`,
     `<strong>Müjde:</strong> <a href="rehber/pardus-meb-25-surumleri/" onclick="return handleGuideLink(event, 'pardus-meb-25-surumleri')" style="color: inherit; text-decoration: underline; cursor: pointer; font-weight: 600;">Pardus MEB 25 Yeni Sürümleri Yayında! (LAB &amp; İdari İndir) <i class="fas fa-arrow-right" style="font-size:0.8rem;"></i></a>`,
     `<strong>Saha Rehberi:</strong> <a href="rehber/etap-tahta-pasif-aksiyon-rehberi/" onclick="return handleGuideLink(event, 'etap-tahta-pasif-aksiyon-rehberi')" style="color: inherit; text-decoration: underline; cursor: pointer; font-weight: 600;">Etkileşimli Tahtanız Pasif mi? Saha Aksiyon Rehberi <i class="fas fa-arrow-right" style="font-size:0.8rem;"></i></a>`,
