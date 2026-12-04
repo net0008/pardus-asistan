@@ -320,7 +320,7 @@
     "windows_karsiligi": "Rufus / Format",
     "icon": "fa-hdd",
     "steps": [
-      "**1. İndir:** <a href='https://meb.ai/UEz0iVD' target='_blank'>meb.ai/UEz0iVD</a> adresinden Pardus ETAP 23.4 ISO dosyasını indirin.",
+      "**1. İndir:** <a href='https://meb.ai/UEz0iVD' target='_blank'>meb.ai/UEz0iVD</a> adresinden Pardus ETAP 23.5 ISO dosyasını indirin.",
       "**2.** **Rufus** programını açın, ISO'yu seçin.",
       "**3.** Başlat'a basınca çıkan uyarıda mutlaka **DD Yansısı (DD Image)** modunu seçin."
     ]

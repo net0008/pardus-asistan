@@ -326,7 +326,7 @@
     "windows_karsiligi": "Rufus / Format",
     "icon": "fa-hdd",
     "steps": [
-      "**1. İndir:** <a href='https://meb.ai/UEz0iVD' target='_blank'>meb.ai/UEz0iVD</a> bu adreste bulunan **Pardus ETAP 23.4 ISO** dosyasını indirin.",
+      "**1. İndir:** <a href='https://meb.ai/UEz0iVD' target='_blank'>meb.ai/UEz0iVD</a> bu adreste bulunan **Pardus ETAP 23.5 ISO** dosyasını indirin.",
       "a. USB'yi Windows işletim sistemine sahip bilgisayardan yapyorsanız **Rufus** programını https://rufus.ie/tr/ adresinden indirin. Ardından, Rufus programını açın, ISO'yu seçin. Başlat'a basınca çıkan uyarıda mutlaka **DD Yansısı (DD Image)** modunu seçin.",
       "b. USB'yi Pardus kurulu bir bilgisayardan yapıyorsanız. Pardus Disk Yazıcı:**Pardus Disk Kalıbı Yazıcı** programı ile ISO'yu belleğe yazdırabilirsiniz."
     ]
